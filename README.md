@@ -11,7 +11,7 @@ Salvador, BA - Brasil
 
 ## Sobre mim
 
-Profissional de TI com cerca de **4 anos de atuação** em sustentação de ambientes de missão crítica (Rede Bahia), atuando em atendimento N1/N2, operação de plataformas ITSM (**GLPI** e **ServiceNow**), suporte a aproximadamente **500 ativos**, administração em **Active Directory/GPO**, monitoramento com **Zabbix** e **Grafana**, ambientes **Linux** e **Windows**, além da criação e execução de procedimentos operacionais padrão (**POPs**).
+Profissional de TI com cerca de **4 anos de atuação** em sustentação de ambientes de missão crítica, atuando em atendimento N1/N2, operação de plataformas ITSM (**GLPI** e **ServiceNow**), suporte a aproximadamente **500 ativos**, administração em **Active Directory/GPO**, monitoramento com **Zabbix** e **Grafana**, ambientes **Linux** e **Windows**, além da criação e execução de procedimentos operacionais padrão (**POPs**).
 
 Combinando base técnica em **Eletrônica (IFBA)** e graduação em andamento em **Análise e Desenvolvimento de Sistemas (UNIJORGE, 4º semestre)**, aplico disciplina de operações, diagnóstico estruturado de incidentes e foco em confiabilidade na construção de **interfaces web práticas** e **automações operacionais**.
 
@@ -72,7 +72,7 @@ Combinando base técnica em **Eletrônica (IFBA)** e graduação em andamento em
 
 ### About Me
 
-IT professional based in Salvador, Brazil, with around **4 years of experience** supporting mission-critical environments (Rede Bahia) across N1/N2 support, ITSM platforms (**GLPI** and **ServiceNow**), support for roughly **500 assets**, **Active Directory/GPO**, monitoring (**Zabbix** and **Grafana**), **Linux/Windows** systems, and standard operating procedures (SOPs).
+IT professional based in Salvador, Brazil, with around **4 years of experience** supporting mission-critical environments across N1/N2 support, ITSM platforms (**GLPI** and **ServiceNow**), support for roughly **500 assets**, **Active Directory/GPO**, monitoring (**Zabbix** and **Grafana**), **Linux/Windows** systems, and standard operating procedures (SOPs).
 
 With a Technical Diploma in **Electronics (IFBA, 2022)** and an ongoing degree in **Systems Analysis and Development (UNIJORGE, 4th semester)**, I apply operational discipline and structured incident analysis to build **practical web interfaces** and **workflow automation tools**.
 
